@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Pro X</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div class="background"></div>
+
+<!-- Loading Screen -->
+
+<div id="loader">
+
+<div class="loader-circle"></div>
+
+<h2>Loading Weather...</h2>
+
+</div>
+
+<!-- Main App -->
+
+<div class="app">
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="logo">
+
+<h1>🌤 Weather Pro X</h1>
+
+</div>
+
+<div class="header-right">
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+<button id="locationBtn">
+
+📍 My Location
+
+</button>
+
+</div>
+
+</header>
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+<div class="search-container">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Search for any city...">
+
+<button id="searchBtn">
+
+Search
+
+</button>
+
+<div id="suggestions"></div>
+
+</div>
+
+</section>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h2 id="cityName">
+
+Search a city
+
+</h2>
+
+<p id="date">
+
+Loading...
+
+</p>
+
+<h1 id="temperature">
+
+--
+
+</h1>
+
+<p id="description">
+
+Weather information will appear here.
+
+</p>
+
+<p id="feelsLike">
+
+Feels Like: --
+
+</p>
+
+</div>
+
+<div class="hero-right">
+
+<img
+id="weatherIcon"
+src=""
+alt="Weather Icon">
+
+</div>
+
+</section><!-- ================= WEATHER DETAILS ================= -->
+
+<section class="details-grid">
+
+<div class="card">
+
+<div class="card-icon">💧</div>
+
+<h3>Humidity</h3>
+
+<p id="humidity">--</p>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">💨</div>
+
+<h3>Wind Speed</h3>
+
+<p id="wind">--</p>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">🌡️</div>
+
+<h3>Pressure</h3>
+
+<p id="pressure">--</p>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">👁️</div>
+
+<h3>Visibility</h3>
+
+<p id="visibility">--</p>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">☀️</div>
+
+<h3>UV Index</h3>
+
+<p id="uvIndex">--</p>
+
+</div>
+
+<div class="card">
+
+<div class="card-icon">🌧️</div>
+
+<h3>Rain Chance</h3>
+
+<p id="rainChance">--</p>
+
+</div>
+
+</section>
+
+<!-- ================= HOURLY FORECAST ================= -->
+
+<section class="hourly-section">
+
+    <div class="section-header">
+        <h2>🕒 Hourly Forecast</h2>
+        <span>Today</span>
+    </div>
+
+    <div id="hourlyForecast" class="hourly-scroll"></div>
+
+</section>
+<!-- ================= 7 DAY FORECAST ================= -->
+
+<section class="forecast-section">
+
+    <div class="section-header">
+        <h2>📅 7-Day Forecast</h2>
+    </div>
+
+    <div id="forecastCards" class="forecast-list"></div>
+
+</section>
+<!-- ================= EXTRA INFO ================= -->
+
+<section class="extra-info">
+
+<div class="air-quality glass-card">
+
+<h2>Air Quality</h2>
+
+<p id="airQuality">
+Loading...
+</p>
+
+</div>
+
+<div class="sun-card glass-card">
+
+<h2>Sun Information</h2>
+
+<p id="sunrise">
+
+Sunrise: --
+
+</p>
+
+<p id="sunset">
+
+Sunset: --
+
+</p>
+
+</div>
+
+</section><!-- ================= TEMPERATURE CHART ================= -->
+
+<section class="chart-section">
+
+<h2>Temperature Trend</h2>
+
+<div class="glass-card chart-card">
+
+<canvas id="temperatureChart"></canvas>
+
+</div>
+
+</section>
+
+<!-- ================= WEATHER MAP ================= -->
+
+<section class="map-section">
+
+<h2>Location Map</h2>
+
+<div class="glass-card">
+
+<div id="weatherMap"></div>
+
+</div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+Weather Pro X • Live Weather Dashboard
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
